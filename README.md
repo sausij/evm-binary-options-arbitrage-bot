@@ -1,4 +1,4 @@
-# BinaryOptionsArbBotEVM
+# EVM binary options arbitrage bot
 
 ## Description
 

@@ -1,10 +1,3 @@
-//TODO:
-// Use the odds to make sure we can be fully hedged"
-// Make the bets"
-// Repeat
-// logic to manage the wallets balance, make sure its sufficient etc etc
-// maybe play with units of the total balance like pro sports betters do.
-// save them into a json
 require("dotenv").config();
 import { minimumInterval } from "./utils/constants";
 import games from "./utils/games";
